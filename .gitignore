@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/baidu.py
+!/connect.py
+!/engine.py
+!/main.py
+!/README.md
+!/install.ps1
+!/folders.example.json
